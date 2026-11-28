@@ -1,0 +1,30 @@
+* {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: #F5F5F5;
+}
+
+.card {
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    flex-flow: flow;
+    gap: 5px;
+    width: 334px;
+    height: 409px;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+
+.cardSpan {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
