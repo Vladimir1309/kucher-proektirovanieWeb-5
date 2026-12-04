@@ -7,15 +7,16 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <h1>Harry Potter</h1>
-    <span>View all characters from the Harry Potter universe</span>
-
-    <div>
-      <div>
+    <div class="mainPotter">
+      <h1>Harry Potter</h1>
+      <span>View all characters from the Harry Potter universe</span>
+    </div>
+    <div class="mainSearch">
+      <div class="mainName">
         <label for="name">Name</label>
-        <input id="name" />
+        <input id="name" placeholder="Hermione" />
       </div>
-      <div>
+      <div class="mainSchool">
         <label for="school">School</label>
         <select name="school" id="school">
           <option value="">Choose one</option>
@@ -25,25 +26,24 @@
           <option value="4">...</option>
         </select>
       </div>
-      <hr />
-      <div class="cards">
-        <div class="card">
-          <img
-            src="https://images.entertainment.ie/uploads/2020/04/14154350/Emma-Watson-Hermione-Granger-Harry-Potter.jpg"
-            alt="${role}"
-          />
-          <div class="cardSpan">
-            <span>${role}</span>
-            <span>Actor: ${actor}</span>
-            <span>Gender: ${gender}</span>
-            <span>House: ${house}</span>
-            <span>Wand core: ${wandCore}</span>
-            <span>Alive: ${isAlive}</span>
-          </div>
+    </div>
+    <hr />
+    <div class="cards">
+      <div class="card">
+        <img
+          src="https://images.entertainment.ie/uploads/2020/04/14154350/Emma-Watson-Hermione-Granger-Harry-Potter.jpg"
+          alt="${role}"
+        />
+        <div class="cardSpan">
+          <span>${role}</span>
+          <span>Actor: ${actor}</span>
+          <span>Gender: ${gender}</span>
+          <span>House: ${house}</span>
+          <span>Wand core: ${wandCore}</span>
+          <span>Alive: ${isAlive}</span>
         </div>
       </div>
     </div>
-
-    <script src="script.js"></script>
+    <script src="app.js"></script>
   </body>
 </html>
