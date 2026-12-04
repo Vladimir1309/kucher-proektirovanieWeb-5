@@ -14,7 +14,7 @@
     <div class="mainSearch">
       <div class="mainName">
         <label for="name">Name</label>
-        <input id="name" placeholder="Hermione" />
+        <input id="name" class="name" name="name" placeholder="Hermione" />
       </div>
       <div class="mainSchool">
         <label for="school">School</label>
@@ -22,28 +22,13 @@
           <option value="">Choose one</option>
           <option value="Gryffindor">Gryffindor</option>
           <option value="Slytherin">Slytherin</option>
-          <option value="3">...</option>
-          <option value="4">...</option>
+          <option value="Ravenclaw">Ravenclaw</option>
+          <option value="Hufflepuff">Hufflepuff</option>
         </select>
       </div>
     </div>
     <hr />
-    <div class="cards">
-      <div class="card">
-        <img
-          src="https://images.entertainment.ie/uploads/2020/04/14154350/Emma-Watson-Hermione-Granger-Harry-Potter.jpg"
-          alt="${role}"
-        />
-        <div class="cardSpan">
-          <span>${role}</span>
-          <span>Actor: ${actor}</span>
-          <span>Gender: ${gender}</span>
-          <span>House: ${house}</span>
-          <span>Wand core: ${wandCore}</span>
-          <span>Alive: ${isAlive}</span>
-        </div>
-      </div>
-    </div>
+    <div class="cards"></div>
     <script src="app.js"></script>
   </body>
 </html>
