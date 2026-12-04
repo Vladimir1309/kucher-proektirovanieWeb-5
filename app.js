@@ -116,6 +116,12 @@ function filterHP() {
       !item.house.includes("Choose one")
     ) {
       newHPUniverse.push(item);
+    } else if (
+      item.actor.toLowerCase().trim().includes(valueInput) &&
+      item.house.includes(valueSelect) &&
+      !item.house.includes("Choose one")
+    ) {
+      newHPUniverse.push(item);
     }
   });
 
